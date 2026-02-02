@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "app",
+    "slug": "app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/img/logo_c.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/img/logo_c.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a412d9c6-f24a-4976-92e2-e38af5c4eac0"
+      }
+    }
+  }
+}
